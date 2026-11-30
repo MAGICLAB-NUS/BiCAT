@@ -9,7 +9,7 @@ Zhongyi Luo,
 
 National University of Singapore
 
-[Paper](https://arxiv.org/abs/2611.23499) · [Project Page](https://magiclab-nus.github.io/BiCAT/) · [BibTeX](#citation)
+[Paper](https://arxiv.org/abs/2611.23499) · [Project Page](https://magiclab-nus.github.io/BiCAT/) · [Models](https://huggingface.co/MAGIClab1224/BiCAT-tokenizer) · [BibTeX](#citation)
 
 <!-- TODO: add a teaser figure, e.g. assets/teaser.png -->
 <!-- <img src="assets/teaser.png" width="90%" alt="BiCAT overview"> -->
@@ -24,6 +24,7 @@ National University of Singapore
 
 ## Contents
 
+- [Models](#models)
 - [Installation](#installation)
 - [Data](#data)
 - [Train the BiCAT Tokenizer](#train-the-bicat-tokenizer)
@@ -32,6 +33,12 @@ National University of Singapore
 - [Repository Layout](#repository-layout)
 - [Citation](#citation)
 - [Acknowledgements](#acknowledgements)
+
+## Models
+
+| Model | Description | Link |
+| --- | --- | --- |
+| BiCAT tokenizer | Pretrained BiCAT action tokenizer | [🤗 MAGIClab1224/BiCAT-tokenizer](https://huggingface.co/MAGIClab1224/BiCAT-tokenizer) |
 
 ## Installation
 
